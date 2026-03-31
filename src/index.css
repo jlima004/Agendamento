@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --color-yellow-light: #DBC170;
+  --color-yellow: #B8952E;
+  --color-yellow-dark: #846F2E;
+
+  --color-gray-100: #F5F4F5;
+  --color-gray-200: #B2AFB6;
+  --color-gray-300: #98959D;
+  --color-gray-400: #7A767F;
+  --color-gray-500: #3E3C41;
+  --color-gray-600: #2E2C30;
+  --color-gray-700: #232225;
+  --color-gray-800: #19181B;
+  --color-gray-900: #050505;
+
+  --font-sans: 'Catamaran', system-ui, sans-serif;
+  --font-content: 'Catamaran', system-ui, sans-serif;
+}
+
+@layer base {
+  :root {
+    /* ShadCN base theme adapted to the PRD dark theme */
+    --background: 280 18% 5%; /* gray-900 equivalent */
+    --foreground: 280 18% 96%; /* gray-100 */
+    --card: 280 11% 18%; /* gray-600 */
+    --card-foreground: 280 18% 96%;
+    --popover: 280 11% 18%; /* gray-600 */
+    --popover-foreground: 280 18% 96%;
+    --primary: 45 60% 45%; /* yellow */
+    --primary-foreground: 280 18% 5%; /* dark text on primary */
+    --secondary: 280 11% 18%; /* gray-600 */
+    --secondary-foreground: 280 18% 96%; 
+    --muted: 280 9% 25%; /* gray-500 */
+    --muted-foreground: 280 7% 55%; /* gray-300 */
+    --accent: 45 60% 45%; /* yellow */
+    --accent-foreground: 280 18% 5%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 280 18% 96%;
+    --border: 280 9% 25%; /* gray-500 */
+    --input: 280 11% 18%; /* gray-600 */
+    --ring: 45 60% 45%; /* yellow */
+    --radius: 0.5rem;
+  }
+
+  body {
+    @apply bg-gray-900 text-gray-100 font-sans antialiased selection:bg-yellow selection:text-gray-900;
+  }
+}

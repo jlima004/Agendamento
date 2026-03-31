@@ -1,0 +1,13 @@
+- Checking registry.
+✔ Checking registry.
+- Installing dependencies.
+- Installing dependencies.
+✔ Installing dependencies.
+- Updating files.
+ℹ Updated 2 files:
+  - @/components/ui/label.tsx
+  - @/components/ui/calendar.tsx
+ℹ Skipped 3 files: (files might be identical, use --overwrite to overwrite)
+  - @/components/ui/button.tsx
+  - @/components/ui/popover.tsx
+  - @/components/ui/input.tsx
